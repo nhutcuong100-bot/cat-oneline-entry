@@ -1,0 +1,4 @@
+SUBMIT-READY
+bounty: u-jackxyz72-describe-your-cat-in-one-line-96d0b02e
+entry: main.py -> /output/entry.txt (120 chars, one line)
+beacon anchor: 898f2c2720eedeb4a4039d3173aae679cb300fb5
